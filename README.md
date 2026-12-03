@@ -26,7 +26,7 @@ Costruisco applicazioni web full-stack con **NestJS** e **React**, mi occupo di 
 
 ---
 
-## 💼 Esperienza — Tirocinio @ Logicos
+## 💼 Esperienza — Dipendente @ Logicos
 
 - **Suite gestionale full-stack** (NestJS + React/Ant Design + PostgreSQL): sviluppo di moduli backend e componenti frontend, code review, risoluzione di problemi di dependency injection, gestione di relazioni many-to-many, editor JSON chiave-valore dinamici.
 - **Sistema di monitoraggio applicativi**: servizio Node.js/Express che esegue test UI (Puppeteer) e API (Axios) programmati, salva lo storico su SQLite e invia report via Telegram. Containerizzato con Docker.
